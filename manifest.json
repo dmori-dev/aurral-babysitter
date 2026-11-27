@@ -1,0 +1,18 @@
+{
+  "id": "babysitter",
+  "name": "Download Babysitter",
+  "version": "0.1.0",
+  "api": 1,
+  "description": "Automatically approves blocked downloads (duration mismatches that are usually fine) and retries failed ones, so you don't have to click Search or Accept yourself.",
+  "repository": "https://github.com/dmori-dev/aurral-babysitter",
+  "uses": ["Aurral's own API"],
+  "settings": [
+    { "key": "autoApprove", "label": "Auto-approve length-mismatch blocks", "type": "boolean", "help": "Approves tracks blocked with the 'no comparable length' reason. These are usually live, radio-edit, or remaster versions that are fine." },
+    { "key": "autoRetry", "label": "Auto-retry failed downloads", "type": "boolean", "help": "Retries any track whose download failed, once per cooldown window." },
+    { "key": "retryCooldownHours", "label": "Retry cooldown (hours)", "type": "number", "help": "Don't retry the same failed track more than once per this many hours. Default 24." },
+    { "key": "dryRun", "label": "Dry run (log only, don't act)", "type": "boolean", "help": "Useful for watching what the plugin would do before letting it loose." }
+  ],
+  "test": true,
+  "schedule": "15m",
+  "apiAccess": true
+}
