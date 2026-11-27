@@ -63,6 +63,17 @@ Everything the plugin does is logged under `plugin:babysitter` in Aurral's log.
 - Dry-run mode lets you watch it decide before letting it act.
 - Uses Aurral's own plugin API key, which the admin can revoke at any time by turning the plugin off.
 
+## Support
+
+If this saved you a bunch of manual clicks and you want to send a thanks:
+
+<p>
+  <a href="https://buymeacoffee.com/dmori.dev"><img src="https://img.shields.io/badge/buy%20me%20a-coffee-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee" /></a>
+  <a href="https://venmo.com/u/dillanmori1"><img src="https://img.shields.io/badge/venmo-%40dillanmori1-3d95ce?style=for-the-badge&logo=venmo&logoColor=white" alt="Venmo" /></a>
+</p>
+
+Everything I build is free and open source — no pressure, ever.
+
 ## License
 
 [MIT](LICENSE)

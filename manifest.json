@@ -1,9 +1,9 @@
 {
   "id": "babysitter",
   "name": "Download Babysitter",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "api": 1,
-  "description": "Automatically approves blocked downloads (duration mismatches that are usually fine) and retries failed ones, so you don't have to click Search or Accept yourself.",
+  "description": "Automatically approves blocked downloads (duration mismatches that are usually fine) and retries failed ones, so you don't have to click Search or Accept yourself. If this saved you a bunch of clicks: buymeacoffee.com/dmori.dev or venmo.com/u/dillanmori1 — no pressure, it's free forever.",
   "repository": "https://github.com/dmori-dev/aurral-babysitter",
   "uses": ["Aurral's own API"],
   "settings": [
